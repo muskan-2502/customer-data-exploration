@@ -1,0 +1,11 @@
+customer_id,age,city,annual_income,purchase_amount,membership
+C001,22,Ahmedabad,300000,2500,Gold
+C002,25,Gandhinagar,400000,3200,Silver
+C003,28,Surat,500000,4500,Gold
+C004,24,Vadodara,350000,2800,Silver
+C005,,Ahmedabad,450000,3900,Gold
+C006,30,Surat,,5000,Platinum
+C007,27,Gandhinagar,380000,3100,Silver
+C003,28,Surat,500000,4500,Gold
+C008,23,Vadodara,320000,2700,Silver
+C009,35,Ahmedabad,600000,6500,Platinum
